@@ -5,6 +5,6 @@ public class first {
         byte a = 12 ;
         byte b = 10;
 
-        System.out.println( a & b);
+        System.out.println( a & b); //returns 1 only when both bits are 1
     }
 }

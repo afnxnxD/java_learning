@@ -5,6 +5,6 @@ public class second {
         int a = 12;
         int b = 10;
 
-        System.out.println( a | b);
+        System.out.println( a | b); //returns 1 if atleast one of the bits is 1
     }
 }
